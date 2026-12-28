@@ -1,0 +1,20 @@
+/* العصر: the words keep to a right-hand column over a soft scrim; the tents, the horse and the plain toward the river
+   take the left and centre. On phones the words sit on top over a scrim and the camp keeps the lower half. */
+.asr .stage { background: #2a1c18; }
+.asr .as-col { top: 8vh; max-width: min(100%, 31rem); }
+.asr .as-col::before {
+  content: ""; position: absolute; z-index: -1; inset: -28vh -6vw -22vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(16, 9, 8, .62), rgba(16, 9, 8, .3) 60%, rgba(16, 9, 8, 0));
+}
+.asr .cap { text-shadow: 0 1px 3px rgba(8, 4, 4, .95), 0 2px 22px rgba(8, 4, 4, .85); }
+.asr .qt { font-size: clamp(1.35rem, 1.6vw + .6rem, 2.2rem); max-width: 22ch; text-shadow: 0 1px 3px rgba(8, 4, 4, .95), 0 2px 26px rgba(8, 4, 4, .9); }
+.asr .kick { color: var(--gold-hi); text-shadow: 0 1px 3px rgba(8, 4, 4, .95); }
+.asr .cap + .cap, .asr .cap + .qt { margin-top: .5em; }
+@media (max-width: 640px) {
+  .asr .as-col { top: 5vh; left: 0; right: 0; max-width: 100%; }
+  .asr .as-col::before { inset: -6vh 0 -10vh; background: linear-gradient(to bottom, rgba(16, 9, 8, .86) 60%, rgba(16, 9, 8, 0)); }
+  .asr .cap { font-size: .98rem; line-height: 1.8; }
+  .asr .qt { font-size: 1.24rem; line-height: 1.65; max-width: none; }
+}
+@media (min-width: 641px) { :root:not(.fx-on) .asr .ov { margin: 0 max(4vw, var(--gut-r)) 0 auto; } }
+:root:not(.fx-on) .asr .as-col::before { display: none; }

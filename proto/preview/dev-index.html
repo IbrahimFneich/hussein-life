@@ -1,0 +1,819 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{box-sizing:border-box}body{margin:0;font:14px -apple-system,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
+<title>مسودة سيرة الحسين (ع)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Amiri+Quran&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@400..700&display=swap">
+<style>
+/* Layout: one RTL scroll film, the grammar of «سيرة أمير المؤمنين» and «سيرة النبي ﷺ»: night bands carry pinned
+   canvas scenes, vellum bands carry the reading. Re-keyed for al-Husayn (ع): the dark red of his cloak in holy.js and
+   the dust of Karbala on a warm night; gold kept for verses and the disc; the Euphrates blue only inside scenes and
+   for notes. Single committed dark look, like its sisters. */
+:root {
+  --night: #0b0706;
+  --night2: #130c0a;
+  --night3: #1d1310;
+  --crimson: #8c2c23;
+  --crimson-hi: #e3937f;
+  --crimson-deep: #3a1511;
+  --dust: #c9a27b;
+  --gold: #c9a54e;
+  --gold-hi: #f3d98f;
+  --river: #9cc9d6;
+  --paper: #e8dcc4;
+  --on-paper: #22170f;
+  --on-paper-dim: #5e4f40;
+  --paper-line: rgba(122, 62, 34, .32);
+  --paper-acc: #7d2a20;
+  --fg: #efe5da;
+  --fg-dim: #ab998b;
+  --line: rgba(201, 165, 78, .26);
+  --f-kufi: "Reem Kufi", "Noto Kufi Arabic", "Geeza Pro", sans-serif;
+  --f-naskh: Amiri, "Noto Naskh Arabic", "Geeza Pro", serif;
+  --f-quran: "Amiri Quran", Amiri, "Noto Naskh Arabic", serif;
+  --f-ui: "IBM Plex Sans Arabic", "Geeza Pro", system-ui, sans-serif;
+  --gut: max(16px, env(safe-area-inset-left, 0px));
+  --gut-r: max(16px, env(safe-area-inset-right, 0px));
+  color-scheme: dark;
+}
+html { background: var(--night); }
+body { background: var(--night); color: var(--fg); font-family: var(--f-naskh); font-size: clamp(17px, .8vw + 13px, 21px); line-height: 1.9; overflow-x: clip; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+a { color: var(--gold-hi); }
+:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 3px; }
+.wrap { padding-left: var(--gut); padding-right: var(--gut-r); }
+.in { max-width: 72rem; margin-inline: auto; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0; text-wrap: pretty; }
+
+.kick { font-family: var(--f-ui); font-weight: 500; font-size: .74rem; letter-spacing: .02em; line-height: 1.6; color: var(--gold); margin: 0 0 .5rem; }
+.src { display: inline-block; font-family: var(--f-ui); font-size: .7rem; line-height: 1.5; color: var(--gold); border: 1px solid rgba(201, 165, 78, .45); border-radius: 2px; padding: .12rem .5rem; margin-top: .55rem; }
+.src em { font-style: normal; color: var(--fg-dim); margin-inline-start: .4rem; }
+.src.ok em { color: var(--river); }
+.src.late { border-style: dashed; }
+.paper .src { color: #7a5f22; border-color: var(--paper-line); }
+.paper .src em { color: var(--on-paper-dim); }
+.paper .src.ok em { color: #2f5f6c; }
+.ayah { font-family: var(--f-quran); color: var(--gold-hi); font-size: clamp(1.2rem, 1.5vw + .6rem, 2rem); line-height: 2.1; text-wrap: balance; }
+
+/* ---------- ribbon ---------- */
+.ribbon { background: var(--crimson-deep); border-bottom: 1px solid rgba(227, 147, 127, .25); padding-block: .7rem; }
+.ribbon-in { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: baseline; font-family: var(--f-ui); font-size: .86rem; line-height: 1.7; color: var(--fg); }
+.tag { font-weight: 600; color: var(--night); background: var(--crimson-hi); padding: .05rem .55rem; border-radius: 2px; font-size: .74rem; }
+.ribbon p { flex: 1 1 22rem; min-width: 0; }
+
+/* ---------- hero ---------- */
+.hero { position: relative; min-height: clamp(600px, 92vh, 960px); display: flex; align-items: center; overflow: hidden; isolation: isolate; }
+.hero .cv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; z-index: -2; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to left, rgba(11, 7, 6, .92) 0%, rgba(11, 7, 6, .58) 38%, rgba(11, 7, 6, 0) 62%); }
+.hero-txt { width: 100%; padding-block: 4rem; }
+.hero-txt .in > * { max-width: 34rem; }
+.name { font-family: var(--f-naskh); font-weight: 700; font-size: clamp(2.6rem, 5.4vw + .5rem, 5.6rem); line-height: 1.35; color: var(--fg); text-shadow: 0 2px 30px rgba(0, 0, 0, .6); }
+.name .as { color: var(--crimson-hi); font-size: .5em; vertical-align: .2em; }
+.lede { margin-top: .9rem; font-size: 1.08em; color: var(--fg); max-width: 30rem; }
+.hq { margin: 1.5rem 0 0; padding-inline-start: 1rem; border-inline-start: 2px solid rgba(227, 147, 127, .4); }
+.qt-s { font-size: 1.12em; line-height: 1.95; }
+.hero-note { position: absolute; bottom: 1rem; left: var(--gut); font-family: var(--f-ui); font-size: .72rem; color: var(--fg-dim); }
+
+/* ---------- pinned scenes ---------- */
+.scene { position: relative; height: 260vh; }
+.stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; isolation: isolate; }
+.stage .cv { position: absolute; inset: 0; width: 100%; height: 100%; display: block; z-index: 0; }
+.ov { position: absolute; z-index: 2; top: 8vh; right: max(4vw, var(--gut-r)); max-width: min(calc(100% - 32px), 31rem); transition: opacity .5s ease; }
+.ov .cap { font-size: 1.08em; line-height: 1.95; text-shadow: 0 1px 14px rgba(0, 0, 0, .75); }
+.ov .cue { margin-top: .8rem; font-family: var(--f-ui); font-size: .74rem; color: var(--fg-dim); }
+.ov .gloss { margin-top: .7rem; font-family: var(--f-ui); font-size: .8rem; line-height: 1.85; color: var(--fg); }
+.ov .gloss b { color: var(--gold-hi); font-weight: 500; }
+.ov .ayah { font-size: clamp(1.1rem, 1.2vw + .6rem, 1.6rem); }
+.dusk .ov[data-ph="a"], .noon .ov[data-ph="b"] { opacity: 0; pointer-events: none; }
+@media (min-width: 820px) {
+  .ov[data-ph="a"] .cap { color: #2b190f; text-shadow: 0 1px 12px rgba(255, 244, 222, .7); }
+  .ov[data-ph="a"] .kick { color: #7d2a20; }
+  .ov[data-ph="a"] .cue { color: #5b4330; }
+  .ov[data-ph="a"] .src { color: #6b3a1c; border-color: rgba(107, 58, 28, .5); }
+  .ov[data-ph="a"] .src.ok em { color: #2f5f6c; }
+}
+@media (max-width: 819px) {
+  .ov { top: 5vh; left: var(--gut); right: var(--gut-r); max-width: none; }
+  .ov::before { content: ""; position: absolute; inset: -5vh calc(-1 * var(--gut-r)) -2.5rem calc(-1 * var(--gut)); z-index: -1; background: linear-gradient(to bottom, rgba(11, 7, 6, .93) 70%, rgba(11, 7, 6, 0)); }
+  .hero { align-items: flex-start; }
+  .hero::after { background: linear-gradient(to bottom, rgba(11, 7, 6, .93) 0%, rgba(11, 7, 6, .72) 46%, rgba(11, 7, 6, 0) 66%); }
+  .hero-txt { padding-block: 2.5rem 44vh; }
+  .ov .cap { font-size: .96em; line-height: 1.85; }
+  .ov .gloss { display: none; }
+}
+
+/* ---------- section scaffolding ---------- */
+.band { padding-block: clamp(3.5rem, 7vw, 6.5rem); background: var(--night2); border-top: 1px solid rgba(201, 165, 78, .12); }
+.sh { font-family: var(--f-kufi); font-weight: 600; font-size: clamp(1.6rem, 2vw + .9rem, 2.5rem); line-height: 1.4; color: var(--fg); }
+.sub { margin-top: .6rem; color: var(--fg-dim); max-width: 46rem; font-size: .95em; }
+
+/* identity */
+.sw { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 2rem; }
+.sw figure { margin: 0; }
+.sw i { display: block; aspect-ratio: 4 / 3; max-width: 100%; background: var(--c); border: 1px solid rgba(239, 229, 218, .14); border-radius: 2px; }
+.sw figcaption { margin-top: .4rem; font-family: var(--f-ui); font-size: .76rem; color: var(--fg-dim); }
+.sibs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 1.6rem; }
+.sib { min-width: 0; border: 1px solid rgba(239, 229, 218, .1); border-radius: 2px; padding: .7rem .8rem; display: grid; gap: .45rem; }
+.sib.me { border-color: rgba(227, 147, 127, .55); }
+.sib-row { display: flex; height: 26px; border-radius: 2px; overflow: hidden; }
+.sib-row span { flex: 1; background: var(--c); }
+.sib b { font-family: var(--f-kufi); font-weight: 500; font-size: .95rem; color: var(--fg); }
+.sib small { font-family: var(--f-ui); font-size: .7rem; color: var(--fg-dim); }
+.types { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2.5rem; margin-top: 2.2rem; }
+.types p { min-width: 0; border-top: 1px solid var(--line); padding-top: .7rem; }
+.types small { display: block; font-family: var(--f-ui); font-size: .7rem; color: var(--fg-dim); margin-bottom: .2rem; }
+.t-k { font-family: var(--f-kufi); font-size: 1.6rem; color: var(--fg); }
+.t-n { font-family: var(--f-naskh); font-size: 1.15rem; }
+.t-q { font-family: var(--f-quran); font-size: 1.35rem; color: var(--gold-hi); }
+.t-u { font-family: var(--f-ui); font-size: .95rem; }
+@media (max-width: 640px) { .sw { grid-template-columns: repeat(3, minmax(0, 1fr)); } .sibs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .types { grid-template-columns: 1fr; } }
+
+/* vellum band */
+.paper { background: var(--paper); color: var(--on-paper); padding-block: clamp(3.5rem, 7vw, 6.5rem); }
+.paper .kick { color: #7a5f22; }
+.paper h2 { font-family: var(--f-kufi); font-weight: 600; font-size: clamp(1.7rem, 2.4vw + .8rem, 2.8rem); line-height: 1.4; }
+.pq { margin: 1.6rem 0 0; max-width: 46rem; }
+.pq p { font-size: clamp(1.3rem, 1.3vw + .8rem, 1.85rem); line-height: 2; font-weight: 700; }
+.reply { margin: 1.4rem 0 0; max-width: 44rem; padding-inline-start: 1rem; border-inline-start: 2px solid var(--paper-line); }
+.reply p { font-size: 1.05em; }
+.facts { list-style: none; margin: 2.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; border-top: 1px solid var(--paper-line); padding-top: 1.4rem; max-width: 58rem; }
+.facts li { min-width: 0; display: flex; flex-direction: column; gap: .1rem; }
+.facts b { font-family: var(--f-kufi); font-weight: 600; font-size: 2.3rem; line-height: 1.2; color: var(--paper-acc); font-variant-numeric: tabular-nums; }
+.facts li > span { font-family: var(--f-ui); font-size: .78rem; line-height: 1.5; color: var(--on-paper-dim); }
+.facts-src { margin-top: .4rem; }
+@media (max-width: 640px) { .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* chapter map */
+.eras { display: grid; gap: 2.6rem; margin-top: 2.4rem; }
+.era-h { display: flex; flex-wrap: wrap; gap: .2rem 1rem; align-items: baseline; padding-bottom: .6rem; border-bottom: 1px solid var(--line); }
+.era-h h3 { font-family: var(--f-kufi); font-weight: 500; font-size: 1.35rem; color: var(--gold-hi); }
+.era-h span { font-family: var(--f-ui); font-size: .78rem; color: var(--fg-dim); }
+.ch { list-style: none; margin: 0; padding: 0; }
+.ch li { display: grid; grid-template-columns: 2.2rem 9rem minmax(0, 1fr) auto; gap: .2rem 1rem; align-items: baseline; padding-block: .75rem; border-bottom: 1px solid rgba(239, 229, 218, .07); }
+.ch .n { font-family: var(--f-ui); font-size: .76rem; color: var(--fg-dim); font-variant-numeric: tabular-nums; }
+.ch .d { font-family: var(--f-ui); font-size: .8rem; color: var(--crimson-hi); }
+.ch .t { min-width: 0; }
+.ch .t b { font-family: var(--f-kufi); font-weight: 500; font-size: 1.08rem; color: var(--fg); margin-inline-end: .6rem; }
+.ch .t span { font-size: .92em; color: var(--fg-dim); }
+.ch .t small { display: block; font-family: var(--f-ui); font-size: .7rem; color: rgba(201, 165, 78, .88); margin-top: .1rem; }
+.k { justify-self: end; white-space: nowrap; font-family: var(--f-ui); font-size: .7rem; line-height: 1.5; padding: .1rem .5rem; border-radius: 2px; }
+.k.new { background: rgba(140, 44, 35, .35); color: var(--crimson-hi); border: 1px solid rgba(227, 147, 127, .35); }
+.k.sis { color: var(--gold-hi); border: 1px solid rgba(201, 165, 78, .5); }
+.k.read { color: var(--paper); border: 1px dashed rgba(232, 220, 196, .4); }
+.k.here { background: var(--gold); color: var(--night); font-weight: 600; }
+.flag { font-style: normal; font-family: var(--f-ui); font-size: .66rem; color: var(--river); border: 1px solid rgba(156, 201, 214, .45); border-radius: 2px; padding: 0 .35rem; margin-inline-start: .4rem; vertical-align: .1em; }
+.legend { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin-top: 1.2rem; font-family: var(--f-ui); font-size: .76rem; color: var(--fg-dim); align-items: center; }
+@media (max-width: 720px) {
+  .ch li { grid-template-columns: 1.8rem minmax(0, 1fr); }
+  .ch .d, .ch .t { grid-column: 2; }
+  .ch .k { grid-column: 2; justify-self: start; }
+}
+
+/* figure rules */
+.studio { margin-top: 2.2rem; background: radial-gradient(ellipse at 50% 85%, #2a1814 0%, var(--night) 70%); border: 1px solid rgba(201, 165, 78, .16); border-radius: 2px; }
+.studio canvas { display: block; width: 100%; height: 250px; }
+.poses { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 0 0 .9rem; text-align: center; font-family: var(--f-ui); font-size: .76rem; color: var(--fg-dim); }
+.rules { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 2.5rem; }
+.rules li { min-width: 0; border-top: 1px solid var(--line); padding-top: .7rem; font-size: .95em; }
+.rules b { color: var(--fg); }
+.rules .prop { color: var(--crimson-hi); font-family: var(--f-ui); font-size: .72rem; margin-inline-start: .3rem; }
+@media (max-width: 720px) { .rules { grid-template-columns: 1fr; } }
+
+/* sources */
+.tbl { margin-top: 2rem; overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 40rem; font-size: .9em; }
+th, td { text-align: right; padding: .65rem .8rem; border-bottom: 1px solid rgba(239, 229, 218, .08); vertical-align: baseline; }
+th { font-family: var(--f-ui); font-weight: 500; font-size: .74rem; color: var(--gold); border-bottom-color: var(--line); }
+td:first-child { font-weight: 700; color: var(--fg); white-space: nowrap; }
+td.y { font-family: var(--f-ui); font-size: .8rem; color: var(--fg-dim); white-space: nowrap; }
+tr.late td { color: var(--fg-dim); }
+.split { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2.5rem; margin-top: 3rem; }
+.box { border: 1px solid rgba(156, 201, 214, .3); background: rgba(156, 201, 214, .035); padding: 1.3rem 1.4rem; border-radius: 2px; }
+.box h3, .carry h3 { font-family: var(--f-kufi); font-weight: 500; font-size: 1.2rem; color: var(--fg); }
+.box ol { margin: .9rem 0 0; padding-inline-start: 1.3rem; display: grid; gap: .6rem; font-size: .92em; }
+.box ol b { color: var(--river); font-weight: 700; }
+.carry ul { list-style: none; margin: .9rem 0 0; padding: 0; display: grid; gap: .55rem; font-size: .92em; }
+.carry li { padding-inline-start: 1rem; border-inline-start: 2px solid rgba(227, 147, 127, .4); }
+@media (max-width: 820px) { .split { grid-template-columns: 1fr; } }
+
+/* decisions */
+.dec { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 2rem; }
+.dec article { min-width: 0; border: 1px solid var(--line); padding: 1.1rem 1.2rem; border-radius: 2px; display: flex; flex-direction: column; gap: .5rem; }
+.dec h3 { font-family: var(--f-kufi); font-weight: 500; font-size: 1.1rem; color: var(--fg); }
+.dec p { font-size: .9em; color: var(--fg-dim); }
+.dec .rec { font-family: var(--f-ui); font-size: .78rem; line-height: 1.75; color: var(--crimson-hi); margin-top: auto; padding-top: .5rem; border-top: 1px solid rgba(227, 147, 127, .2); }
+@media (max-width: 980px) { .dec { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .dec { grid-template-columns: 1fr; } }
+footer { padding-block: 2rem 3rem; font-family: var(--f-ui); font-size: .76rem; color: var(--fg-dim); background: var(--night); }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene { height: auto; }
+  .stage { position: relative; }
+  .dusk .ov[data-ph="a"], .noon .ov[data-ph="b"] { opacity: 1; }
+  .ov[data-ph="b"] { position: relative; top: auto; right: auto; margin: 0 var(--gut-r) 2rem var(--gut); }
+}
+</style>
+
+<div class="page" dir="rtl" lang="ar">
+
+<header class="ribbon wrap"><div class="in ribbon-in">
+  <span class="tag">مسودة للمعاينة</span>
+  <p>هكذا ستبدو «سيرة الحسين (ع)»: البنية نفسها التي بُنيت عليها <a href="https://ibrahimfneich.github.io/ali-life/" target="_blank" rel="noopener">سيرة أمير المؤمنين (ع)</a> و<a href="https://ibrahimfneich.github.io/mohammad-life/" target="_blank" rel="noopener">سيرة النبي ﷺ</a>، بلونٍ وفصولٍ خاصّة بها. المشهدان هنا عيّنتان تعملان بالتمرير، والنصوص من كتب الإمامية وحدها. كلّ ما عليه «مُطابَق» قوبل حرفاً بحرف على lib.eshia.ir.</p>
+</div></header>
+
+<!-- ============ hero ============ -->
+<section class="hero" aria-label="الافتتاحية">
+  <canvas class="cv" id="cv-hero" aria-hidden="true"></canvas>
+  <div class="hero-txt wrap"><div class="in">
+    <p class="kick">سيرة</p>
+    <h1 class="name">الحُسَيْنُ بْنُ عَلِيٍّ <span class="as">(ع)</span></h1>
+    <p class="lede">من شعبان سنة ٤ إلى عاشوراء سنة ٦١ للهجرة، كما رواها أهل بيته (ع) وكتب شيعتهم، وحدها.</p>
+    <blockquote class="hq">
+      <p class="qt-s">«أمّا بعدُ، فإنّ مَن لحِقَ بي استُشهِد، ومَن لم يلحقْ بي لم يُدرِكِ الفتح»</p>
+      <span class="src ok">كتابه (ع) من مكّة إلى بني هاشم، كامل الزيارات ص٧٦، عن زرارة عن الباقر (ع)<em>مُطابَق</em></span>
+    </blockquote>
+    <blockquote class="hq">
+      <p class="qt-s">«فمضى ظمآنَ، مجاهداً، صابراً، محتسباً، مظلوماً»</p>
+      <span class="src ok">المفيد، الإرشاد ٢:٣١–٣٢<em>مُطابَق</em></span>
+    </blockquote>
+  </div></div>
+  <p class="hero-note">افتتاحية ١ من ٣ تتناوب كما في سيرة علي: ليلة العاشر، الطريق، القبّة</p>
+</section>
+
+<!-- ============ sample scene 1: the road ============ -->
+<section class="scene" id="tariq" aria-label="عيّنة مشهد: الطريق">
+  <div class="stage">
+    <canvas class="cv" id="cv-road" aria-hidden="true"></canvas>
+    <div class="ov">
+      <p class="kick">عيّنة مشهد ١: الطريق</p>
+      <p class="cap">«فسار الحسين (ع) إلى مكّة وهو يقرأ:</p>
+      <p class="ayah">﴿فَخَرَجَ مِنْهَا خَائِفاً يَتَرَقَّبُ قَالَ رَبِّ نَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ﴾»</p>
+      <span class="src ok">الإرشاد ٢:٣٥، والآية من القصص: ٢١<em>مُطابَق</em></span>
+      <p class="gloss">خرج من المدينة <b>«ليلة الأحد ليومين بقيا من رجب»</b> سنة ٦٠، ودخل مكّة <b>«ليلة الجمعة لثلاثٍ مضين من شعبان»</b>، وتوجّه منها إلى العراق <b>«يوم التروية»</b>، ونزل كربلاء <b>«يوم الخميس، وهو اليوم الثاني من المحرّم سنة إحدى وستّين»</b>.</p>
+      <span class="src ok">الإرشاد ٢:٣٤، ٢:٣٥، ٢:٦٦، ٢:٨٤<em>مُطابَق</em></span>
+      <p class="cue">مرِّر: يرتسم الطريق منزلاً منزلاً بالأسماء التي في الإرشاد. عند ذي حُسُم يلقاه الحرّ، فيتياسر «عن طريق العذيب والقادسية». الخريطة تقريبية.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ sample reading band ============ -->
+<section class="paper wrap" aria-labelledby="layla-h"><div class="in">
+  <p class="kick">عيّنة شريط قراءة: ليلة العاشر</p>
+  <h2 id="layla-h">هذا الليلُ قد غشيكم، فاتّخذوه جملاً</h2>
+  <blockquote class="pq">
+    <p>«أمّا بعدُ، فإنّي لا أعلمُ أصحاباً أوفى ولا خيراً من أصحابي، ولا أهلَ بيتٍ أبرَّ ولا أوصلَ من أهل بيتي، فجزاكم الله عنّي خيراً»</p>
+    <span class="src ok">الحسين (ع) لأصحابه، يرويه ابنه عليّ بن الحسين (ع)، الإرشاد ٢:٩١<em>مُطابَق</em></span>
+  </blockquote>
+  <blockquote class="reply">
+    <p>فقالوا: «لِمَ نفعل ذلك؟! لنبقى بعدك؟! لا أرانا الله ذلك أبداً». «بدأهم بهذا القول العبّاس بن عليّ».</p>
+    <span class="src ok">الإرشاد ٢:٩١<em>مُطابَق</em></span>
+  </blockquote>
+  <blockquote class="reply">
+    <p>«وبات الحسين (ع) وأصحابه تلك الليلة ولهم دويٌّ كدويّ النحل، ما بين راكعٍ وساجدٍ وقائمٍ وقاعد»</p>
+    <span class="src ok late">اللهوف، ابن طاووس (ت ٦٦٤هـ)، ص٥٧<em>مُطابَق، مصدرٌ متأخّر</em></span>
+  </blockquote>
+  <ul class="facts">
+    <li><b>٥٨</b><span>سنةً عاشها</span></li>
+    <li><b>٧</b><span>مع جدّه رسول الله ﷺ</span></li>
+    <li><b>٣٠</b><span>مع أبيه أمير المؤمنين (ع)</span></li>
+    <li><b>١٠</b><span>مع أخيه الحسن (ع)</span></li>
+    <li><b>١١</b><span>سنةً إمامته بعد أخيه</span></li>
+  </ul>
+  <span class="src ok facts-src">الإرشاد ٢:١٣٣؛ وفي الكافي ١:٤٦٣ «وله سبعٌ وخمسون سنةً وأشهر»<em>مُطابَق</em></span>
+</div></section>
+
+<!-- ============ sample scene 2: the water ============ -->
+<section class="scene" id="maa" aria-label="عيّنة مشهد: الماء">
+  <div class="stage noon">
+    <canvas class="cv" id="cv-water" aria-hidden="true"></canvas>
+    <div class="ov" data-ph="a">
+      <p class="kick">عيّنة مشهد ٢: الماء، عند ذي حُسُم</p>
+      <p class="cap">«وجاء القوم زهاء ألف فارس مع الحرّ بن يزيد التميمي حتى وقف هو وخيله مقابل الحسين (ع) في حرّ الظهيرة… فقال الحسين (ع) لفتيانه: اسقوا القومَ وأرووهم من الماء، ورشِّفوا الخيلَ ترشيفاً»</p>
+      <span class="src ok">الإرشاد ٢:٧٨<em>مُطابَق</em></span>
+      <p class="cue">مرِّر: تُسقى الخيل فرساً فرساً، «فإذا عبّ فيها ثلاثاً أو أربعاً أو خمساً عُزلت عنه وسقوا آخر، حتى سقوها كلّها».</p>
+    </div>
+    <div class="ov" data-ph="b">
+      <p class="kick">ثمّ على الفرات، في كربلاء</p>
+      <p class="cap">«فبعث عمر بن سعد في الوقت عمرو بن الحجّاج في خمسمائة فارس، فنزلوا على الشريعة وحالوا بين الحسين وأصحابه وبين الماء أن يستقوا منه قطرة، وذلك قبل قتل الحسين بثلاثة أيّام»</p>
+      <span class="src ok">الإرشاد ٢:٨٦–٨٧<em>مُطابَق</em></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ identity ============ -->
+<section class="band wrap" aria-labelledby="id-h"><div class="in">
+  <h2 class="sh" id="id-h">اللون والخط</h2>
+  <p class="sub">أختُ السيرتين في البنية والخطوط، ولها لونها: الأحمر الداكن، وهو لون عباءته (ع) في رسم الموقعين، على تراب كربلاء وليلها. الذهب للآيات وللقرص، والأزرق للفرات داخل المشاهد وللملاحظات.</p>
+  <div class="sw">
+    <figure><i style="--c: var(--night)"></i><figcaption>ليل الخيام</figcaption></figure>
+    <figure><i style="--c: var(--crimson)"></i><figcaption>الأحمر</figcaption></figure>
+    <figure><i style="--c: var(--dust)"></i><figcaption>تراب كربلاء</figcaption></figure>
+    <figure><i style="--c: var(--gold)"></i><figcaption>ذهب القرص</figcaption></figure>
+    <figure><i style="--c: var(--paper)"></i><figcaption>الرَّقّ</figcaption></figure>
+  </div>
+  <div class="sibs">
+    <div class="sib"><div class="sib-row"><span style="--c:#0d0e0b"></span><span style="--c:#c9a54e"></span></div><b>سيرة أمير المؤمنين</b><small>أسود وذهب</small></div>
+    <div class="sib"><div class="sib-row"><span style="--c:#05090d"></span><span style="--c:#2f6e52"></span><span style="--c:#f2ede1"></span></div><b>سيرة النبي ﷺ</b><small>أخضر وأبيض</small></div>
+    <div class="sib"><div class="sib-row"><span style="--c:#050912"></span><span style="--c:#33695c"></span><span style="--c:#dfe7ea"></span></div><b>سيرة الحسن</b><small>فضّة القمر، مسودة</small></div>
+    <div class="sib me"><div class="sib-row"><span style="--c:var(--night)"></span><span style="--c:var(--crimson)"></span><span style="--c:var(--dust)"></span></div><b>سيرة الحسين</b><small>أحمر وتراب، هذه المسودة</small></div>
+  </div>
+  <div class="types">
+    <p class="t-k"><small>الكوفي للعناوين</small>الطريق إلى كربلاء</p>
+    <p class="t-n"><small>النسخ للقراءة</small>فإنّي لا أرى الموتَ إلّا سعادة، ولا الحياةَ مع الظالمين إلّا برماً</p>
+    <p class="t-q"><small>خطّ المصحف للآيات</small>﴿وَلَا تَحْسَبَنَّ الَّذِينَ قُتِلُوا فِي سَبِيلِ اللَّهِ أَمْوَاتاً﴾</p>
+    <p class="t-u"><small>خطّ الواجهة للمراجع والتواريخ</small>الإرشاد، المفيد (ت ٤١٣هـ) ٢:٨٤</p>
+  </div>
+  <span class="src ok">«فإنّي لا أرى الموت…»: تحف العقول ص٢٤٥<em>مُطابَق</em></span>
+</div></section>
+
+<!-- ============ chapter map ============ -->
+<section class="band wrap" aria-labelledby="map-h"><div class="in">
+  <h2 class="sh" id="map-h">خريطة السيرة</h2>
+  <p class="sub">أربعة وثلاثون فصلاً بترتيب الزمن. كلّ فصلٍ مشهدٌ مثبّت يتحرّك بالتمرير، أو شريط قراءة على الرَّق. ما عليه «مُطابَق» قوبل نصّه؛ وما بقي أسماء كتبٍ تُثبت أجزاؤها وصفحاتها عند البناء.</p>
+  <div class="legend">
+    <span class="k here">معروض هنا</span><span class="k new">مشهد جديد</span><span class="k sis">من سيرةٍ أخت</span><span class="k read">شريط قراءة</span><i class="flag">خلاف</i><span>تختلف فيه الروايات</span><i class="flag">سند</i><span>في سنده رواةٌ من غيرنا</span>
+  </div>
+  <div class="eras">
+    <div class="era">
+      <div class="era-h"><h3>في حِجر جدّه ﷺ</h3><span>من سنة ٤ إلى سنة ١١ للهجرة، سبع سنين</span></div>
+      <ol class="ch">
+        <li><span class="n">١</span><span class="d">٣ شعبان ٤ هـ</span><div class="t"><b>المولد</b><i class="flag">خلاف</i><span>في المدينة. «فاستبشرَ به وسمّاه حُسيناً، وعقَّ عنه كبشاً»</span><small>مسار الشيعة ص٦١ ومصباح المتهجّد ص٨٢٦: الثالث من شعبان. الإرشاد ٢:٢٧: لخمسٍ خلون منه سنة ٤. الكافي ١:٤٦٣: سنة ٣. مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">٢</span><span class="d">طفولته</span><div class="t"><b>ريحانتاه</b><i class="flag">سند</i><span>«إنّ ابنيَّ هذين ريحانتايَ من الدنيا»، وهما «سيّدا شباب أهل الجنّة»</span><small>الإرشاد ٢:٢٧–٢٨؛ مُطابَق، وبعض أسانيد هذه الصفحة من طرق العامّة فتُفرز</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">٣</span><span class="d">طفولته</span><div class="t"><b>حسينٌ منّي</b><i class="flag">سند</i><span>«حسين منّي وأنا من حسين، أحبّ الله من أحبّ حسيناً»</span><small>كامل الزيارات ص٥١، عن يعلى بن مرّة؛ مُطابَق، والسند من طرق العامّة</small></div><span class="k read">شريط قراءة</span></li>
+        <li><span class="n">٤</span><span class="d">في حياة النبي ﷺ</span><div class="t"><b>التربة الحمراء</b><i class="flag">سند</i><span>أمّ سلمة والقارورة: «أُسري بي في هذا الوقت إلى موضعٍ من العراق يُقال له كربلاء»</span><small>الإرشاد ٢:١٣٠؛ مُطابَق. وخبر أمّ الفضل قبله (٢:١٢٩) عن الأوزاعي، لا يدخل</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">٥</span><span class="d">٩ – ١٠ هـ</span><div class="t"><b>المباهلة والكساء</b><span>«وكانا حجّةَ الله تعالى لنبيّه في المباهلة»</span><small>الإرشاد ٢:٢٩؛ مُطابَق. المشهدان من سيرة النبي ﷺ</small></div><span class="k sis">من سيرة النبي ﷺ</span></li>
+      </ol>
+    </div>
+    <div class="era">
+      <div class="era-h"><h3>مع أبيه وأخيه</h3><span>من ١١ إلى ٥٠ للهجرة: ثلاثون سنة مع أبيه، وعشرٌ مع أخيه</span></div>
+      <ol class="ch">
+        <li><span class="n">٦</span><span class="d">١١ هـ</span><div class="t"><b>فقدُ الجدّ والأمّ</b><span>رحيل النبي ﷺ، ثمّ فاطمة (ع)</span><small>الكافي، الإرشاد</small></div><span class="k read">شريط قراءة</span></li>
+        <li><span class="n">٧</span><span class="d">٣٦ – ٣٨ هـ</span><div class="t"><b>مع أبيه في حروبه</b><span>الجمل وصفّين والنهروان</span><small>الإرشاد، وقعة صفّين</small></div><span class="k sis">من سيرة علي</span></li>
+        <li><span class="n">٨</span><span class="d">٤٠ – ٥٠ هـ</span><div class="t"><b>أخوه الإمام</b><span>الصلح، ثمّ دفن الحسن (ع): «والله لولا عهدُ الحسن إليّ بحقن الدماء…»</span><small>الإرشاد ٢:١٩؛ مُطابَق، ومشترك مع مسودة سيرة الحسن</small></div><span class="k sis">من سيرة الحسن</span></li>
+      </ol>
+    </div>
+    <div class="era">
+      <div class="era-h"><h3>عشر سنين</h3><span>من ٥٠ إلى ٦٠ للهجرة</span></div>
+      <ol class="ch">
+        <li><span class="n">٩</span><span class="d">بعد ٥٠ هـ</span><div class="t"><b>حتّى تمضي المدّة</b><span>كتب إليه شيعة العراق، فامتنع «وذكرَ أنّ بينه وبين معاوية عهداً وعقداً لا يجوز له نقضُه حتّى تمضي المدّة»</span><small>الإرشاد ٢:٣٢؛ مُطابَق</small></div><span class="k read">شريط قراءة</span></li>
+      </ol>
+    </div>
+    <div class="era">
+      <div class="era-h"><h3>الخروج</h3><span>من رجب ٦٠ إلى المحرّم ٦١</span></div>
+      <ol class="ch">
+        <li><span class="n">١٠</span><span class="d">آخر رجب ٦٠</span><div class="t"><b>ليلة المدينة</b><span>«أصبحوا ثمّ ترون ونرى»، ثمّ خرج من تحت ليلته</span><small>الإرشاد ٢:٣٤؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">١١</span><span class="d">شعبان – ذو الحجّة</span><div class="t"><b>مكّة والكتب</b><span>«فأخرج خُرجين مملوءين صحفاً فنُثرت بين يديه»، وكتابه إلى بني هاشم</span><small>الإرشاد ٢:٣٥، ٢:٨٠؛ كامل الزيارات ص٧٦؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">١٢</span><span class="d">٨ – ٩ ذي الحجّة</span><div class="t"><b>مسلم بن عقيل</b><span>«بايعه منهم ثمانية عشر ألفاً»، ثمّ بقي وحده في الكوفة</span><small>الإرشاد ٢:٤١، ٢:٦٦؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">١٣</span><span class="d">التروية ← ٢ محرّم</span><div class="t"><b>الطريق</b><span>من مكّة إلى كربلاء، منزلاً منزلاً</span><small>الإرشاد ٢:٦٦–٨٤؛ مُطابَق</small></div><span class="k here">معروض هنا</span></li>
+        <li><span class="n">١٤</span><span class="d">ذو حُسُم</span><div class="t"><b>الحرّ والماء</b><span>«اسقوا القوم وأرووهم من الماء»</span><small>الإرشاد ٢:٧٨؛ مُطابَق</small></div><span class="k here">معروض هنا</span></li>
+        <li><span class="n">١٥</span><span class="d">قصر بني مقاتل</span><div class="t"><b>ألسنا على الحقّ؟</b><span>خفق على فرسه ثمّ استرجع، فسأله ابنه عليّ: «ألسنا على الحقّ؟… فإننا إذاً لا نبالي أن نموت محقّين»</span><small>الإرشاد ٢:٨٢؛ مُطابَق</small></div><span class="k read">شريط قراءة</span></li>
+      </ol>
+    </div>
+    <div class="era">
+      <div class="era-h"><h3>كربلاء</h3><span>من ٢ إلى ١٠ المحرّم ٦١</span></div>
+      <ol class="ch">
+        <li><span class="n">١٦</span><span class="d">٢ – ٣ محرّم</span><div class="t"><b>النزول</b><span>نزل يوم الخميس، و«قدم عليهم عمر بن سعد… في أربعة آلاف فارس»</span><small>الإرشاد ٢:٨٤؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">١٧</span><span class="d">قبل العاشر بثلاثة أيّام</span><div class="t"><b>الشريعة</b><span>خمسمائة فارس على الماء</span><small>الإرشاد ٢:٨٦–٨٧؛ مُطابَق</small></div><span class="k here">معروض هنا</span></li>
+        <li><span class="n">١٨</span><span class="d">٩ محرّم</span><div class="t"><b>الأمان المردود</b><span>«لعنك الله ولعن أمانك، أتؤمّننا وابنُ رسول الله لا أمان له؟!»</span><small>الإرشاد ٢:٨٩؛ مُطابَق</small></div><span class="k read">شريط قراءة</span></li>
+        <li><span class="n">١٩</span><span class="d">ليلة العاشر</span><div class="t"><b>هذا الليل قد غشيكم</b><span>خطبته في أصحابه، وجوابهم</span><small>الإرشاد ٢:٩١؛ اللهوف ص٥٧؛ مُطابَق</small></div><span class="k here">معروض هنا</span></li>
+        <li><span class="n">٢٠</span><span class="d">صباح العاشر</span><div class="t"><b>اللهمّ أنت ثقتي</b><i class="flag">خلاف</i><span>اثنان وثلاثون فارساً وأربعون راجلاً، والراية للعبّاس، وخطبته في القوم</span><small>الإرشاد ٢:٩٥–٩٦؛ تحف العقول ص٢٤١، اللهوف ص٥٩؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">٢١</span><span class="d">العاشر</span><div class="t"><b>الحرّ</b><span>«إنّي والله أخيّر نفسي بين الجنّة والنار»</span><small>الإرشاد ٢:٩٩؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">٢٢</span><span class="d">العاشر</span><div class="t"><b>الأنصار</b><span>«ولم يزل يتقدّم رجلٌ رجلٌ من أصحابه فيُقتل، حتّى لم يبقَ مع الحسين إلّا أهلُ بيته خاصّة»</span><small>الإرشاد ٢:٩٧–١٠٦؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">٢٣</span><span class="d">العاشر</span><div class="t"><b>بنو هاشم</b><i class="flag">خلاف</i><span>عليّ الأكبر، والقاسم «كأنّ وجهه شقّة قمر»، والطفل في حِجره، والعبّاس</span><small>الإرشاد ٢:١٠٦–١١٠؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">٢٤</span><span class="d">بعد الظهر</span><div class="t"><b>وحده</b><span>«ما رأيتُ مكثوراً قطّ… أربطَ جأشاً ولا أمضى جَناناً منه»</span><small>الإرشاد ٢:١١١، ٢:١٣٣؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+      </ol>
+    </div>
+    <div class="era">
+      <div class="era-h"><h3>بعد عاشوراء</h3><span>من ١٠ المحرّم إلى ٢٠ صفر ٦١</span></div>
+      <ol class="ch">
+        <li><span class="n">٢٥</span><span class="d">بعد رحيل ابن سعد</span><div class="t"><b>الغاضرية</b><i class="flag">خلاف</i><span>قومٌ من بني أسد «فصلّوا عليهم ودفنوا الحسين (ع) حيث قبره الآن»</span><small>الإرشاد ٢:١١٤؛ مُطابَق</small></div><span class="k read">شريط قراءة</span></li>
+        <li><span class="n">٢٦</span><span class="d">الكوفة</span><div class="t"><b>زينب (ع)</b><span>«كتب الله عليهم القتل فبرزوا إلى مضاجعهم»، وفي اللهوف: «ما رأيتُ إلّا جميلاً»</span><small>الإرشاد ٢:١١٥؛ اللهوف ص٩٤؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">٢٧</span><span class="d">الشام</span><div class="t"><b>في مجلس يزيد</b><span>خطبة زينب (ع)، وكلام عليّ بن الحسين (ع)</span><small>الإرشاد، الاحتجاج، اللهوف؛ تُطابَق</small></div><span class="k read">شريط قراءة</span></li>
+        <li><span class="n">٢٨</span><span class="d">٢٠ صفر</span><div class="t"><b>الأربعون</b><span>رجع حرمه إلى المدينة، وجابر بن عبد الله «أوّل من زاره من الناس»</span><small>مسار الشيعة ص٤٦؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+      </ol>
+    </div>
+    <div class="era">
+      <div class="era-h"><h3>الخواتيم</h3><span>كما في السيرتين: الكلمات، ثمّ الأصحاب، ثمّ الأئمّة، ثمّ الزيارة</span></div>
+      <ol class="ch">
+        <li><span class="n">٢٩</span><span class="d">كلماته</span><div class="t"><b>«إنّ الناس عبيد الدنيا»</b><span>«والدين لعقٌ على ألسنتهم»، وما قاله في مسيره</span><small>تحف العقول ص٢٤٥؛ مُطابَق</small></div><span class="k read">شريط قراءة</span></li>
+        <li><span class="n">٣٠</span><span class="d">أصحابه</span><div class="t"><b>الأنصار بأسمائهم</b><span>حبيب، وزهير، ومسلم بن عوسجة، وبرير، وعابس…</span><small>الإرشاد ٢:٩٥–١٠٦</small></div><span class="k sis">من سيرة علي</span></li>
+        <li><span class="n">٣١</span><span class="d">من بعده</span><div class="t"><b>الأئمّة من ذرّيته</b><span>من عليّ بن الحسين إلى القائم (ع)</span><small>الكافي</small></div><span class="k sis">من سيرة علي</span></li>
+        <li><span class="n">٣٢</span><span class="d">كربلاء</span><div class="t"><b>الحائر</b><span>القبر، ثمّ القبّة والزائرون. «وقد جاءت روايات كثيرة في فضل زيارته بل في وجوبها»</span><small>الإرشاد ٢:١٣٣؛ كامل الزيارات؛ مُطابَق</small></div><span class="k new">مشهد جديد</span></li>
+        <li><span class="n">٣٣</span><span class="d">الزيارة</span><div class="t"><b>زيارته</b><span>زيارة وارث أو زيارة عاشوراء</span><small>كامل الزيارات، مصباح المتهجّد</small></div><span class="k read">شريط قراءة</span></li>
+        <li><span class="n">٣٤</span><span class="d">المراجع</span><div class="t"><b>المصادر</b><span>كلّ كتابٍ بمؤلّفه وسنة وفاته</span></div><span class="k read">شريط قراءة</span></li>
+      </ol>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ figure rules ============ -->
+<section class="band wrap" aria-labelledby="fig-h"><div class="in">
+  <h2 class="sh" id="fig-h">كيف يُرسم (ع)</h2>
+  <p class="sub">القواعد نفسها التي استقرّت في السيرتين، والرسم من الملف نفسه. هذه أوضاعه كما ستظهر في المشاهد.</p>
+  <div class="studio">
+    <canvas id="cv-studio" aria-label="الحسين (ع) في خمسة أوضاع: قائماً، ماشياً، جالساً، ساجداً، راكباً، بحجاب أبيض وقرص ذهبي وعباءة حمراء داكنة"></canvas>
+    <div class="poses" aria-hidden="true"><span>قائماً</span><span>ماشياً</span><span>جالساً</span><span>ساجداً</span><span>راكباً</span></div>
+  </div>
+  <ul class="rules">
+    <li><b>لا وجه يُرسم أبداً.</b> لا له (ع) ولا لأحدٍ غيره.</li>
+    <li><b>الحسين (ع) وأهل الكساء:</b> حجابٌ أبيض على الوجه وقرصٌ ذهبي خلف الرأس، على عادة المنمنمات، وعباءته الحمراء الداكنة كما في الموقعين.</li>
+    <li><b>المصرع لا يُرسم.</b><span class="prop">مقترح</span> لا يُضرب الشخص المحجّب في أيّ مشهد، ولا رأسٌ ولا دمٌ عليه. ينتهي المشهد عند «حتّى قُتل الثلاثة وبقي وحده» (الإرشاد ٢:١١١)، ثمّ الخيام بعد العصر، والنصّ وحده يروي.</li>
+    <li><b>سائر الناس</b> ظلالٌ بلا ملامح، والجيش كتلةٌ لا وجوه فيها. <b>لا موسيقى:</b> صوت المكان، والتلاوة، والسرد.</li>
+  </ul>
+</div></section>
+
+<!-- ============ sources ============ -->
+<section class="band wrap" aria-labelledby="src-h"><div class="in">
+  <h2 class="sh" id="src-h">المصادر</h2>
+  <p class="sub">كتب الإمامية وحدها. الخبر الذي لا يوجد إلّا في غيرها يُحذف، أو يُروى من نصٍّ شيعي إن وُجد. في هذه المسودة ٨٦ مقطعاً قوبلت على lib.eshia.ir، وكلّها طابقت.</p>
+  <div class="tbl">
+    <table>
+      <thead><tr><th>الكتاب</th><th>المؤلف</th><th>الوفاة</th><th>ما يؤخذ منه</th></tr></thead>
+      <tbody>
+        <tr><td>الكافي</td><td>الكليني</td><td class="y">٣٢٩هـ</td><td>باب مولده (ع): السنة واليوم والسنّ</td></tr>
+        <tr><td>كامل الزيارات</td><td>ابن قولويه</td><td class="y">٣٦٧هـ</td><td>كتابه إلى بني هاشم، التربة، فضل زيارته، الزيارات</td></tr>
+        <tr><td>الأمالي، ثواب الأعمال</td><td>الصدوق</td><td class="y">٣٨١هـ</td><td>مجلسا المقتل، والبكاء عليه</td></tr>
+        <tr><td>تحف العقول</td><td>ابن شعبة الحرّاني</td><td class="y">ق ٤</td><td>كلماته وخطبه، بلا أسانيد</td></tr>
+        <tr><td>الإرشاد، مسار الشيعة</td><td>المفيد</td><td class="y">٤١٣هـ</td><td>الخروج والمقتل كاملاً، والتواريخ</td></tr>
+        <tr><td>مصباح المتهجّد</td><td>الطوسي</td><td class="y">٤٦٠هـ</td><td>مولده في الثالث من شعبان، والزيارات</td></tr>
+        <tr><td>الاحتجاج</td><td>أحمد بن عليّ الطبرسي</td><td class="y">ق ٦</td><td>خطب زينب وعليّ بن الحسين (ع)، للمطابقة</td></tr>
+        <tr><td>مناقب آل أبي طالب</td><td>ابن شهرآشوب</td><td class="y">٥٨٨هـ</td><td>تفاصيل المقتل، للمطابقة</td></tr>
+        <tr class="late"><td>مثير الأحزان، اللهوف</td><td>ابن نما، ابن طاووس</td><td class="y">٦٤٥هـ، ٦٦٤هـ</td><td>خطبٌ لا يذكرها الأقدم؛ بتاريخها على الشريحة</td></tr>
+        <tr class="late"><td>بحار الأنوار ٤٤ – ٤٥</td><td>المجلسي</td><td class="y">١١١٠هـ</td><td>دليلٌ إلى المصادر فقط</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="split">
+    <div class="box">
+      <h3>مواضع تُحسم بالنص قبل البناء</h3>
+      <ol>
+        <li><b>«هيهات منّا الذلّة»:</b> في اللهوف (ص٥٩) «بين السلّة والذلّة، وهيهات منّا الذلّة»، وفي تحف العقول (ص٢٤١) «بين الملّة والذلّة، وهيهات منّا الدنيئة». كلاهما مُطابَق؛ يُختار لفظٌ أو يُعرضان معاً.</li>
+        <li><b>العبّاس (ع):</b> في الإرشاد «وأحاط القوم بالعبّاس فاقتطعوه عنه» وقُتل «بعد أن أُثخن بالجراح فلم يستطع حراكاً» (٢:١٠٩–١١٠). القربة وقطع الكفّين ليسا فيه، ويُبحث عنهما في المناقب واللهوف قبل الرسم.</li>
+        <li><b>«حسينٌ منّي»:</b> في كامل الزيارات بسندٍ ينتهي إلى يعلى بن مرّة، من طرق العامّة. يبقى بشريحةٍ تقول ذلك، أو يُحذف.</li>
+        <li><b>«إنّي لم أخرج أشراً ولا بطراً…»:</b> لم يُعثر عليه بعدُ في كتابٍ أقدم من اللهوف؛ يُبحث قبل استعماله.</li>
+        <li><b>الدفن:</b> الإرشاد يذكر بني أسد وحدهم (٢:١١٤). دفنُ عليّ بن الحسين (ع) لأبيه يُبحث في الروايات الإمامية.</li>
+        <li><b>«إن كان دين محمّدٍ لم يستقم إلّا بقتلي…»:</b> شعرٌ متأخّر على لسانه، لا يدخل.</li>
+      </ol>
+    </div>
+    <div class="carry">
+      <h3>ما ينتقل من السيرتين كما هو</h3>
+      <ul>
+        <li>زرّ التشغيل: سردٌ بصوتٍ عربي، وتلاوة الآيات بأصوات عبد الباسط والمنشاوي وپرهيزگار.</li>
+        <li>شريط المشغّل: فصلاً بفصل، وفقرةً بفقرة.</li>
+        <li>زرّ الإنجليزية، والبحث، و«كلمة اليوم» من كلماته في تحف العقول.</li>
+        <li>صوت المكان بلا موسيقى: ريح البادية، والفرات، وليل الخيام.</li>
+        <li>خريطة الطريق تكبر لتشمل طريق الركب بعده: الكوفة، ثمّ الشام، ثمّ المدينة.</li>
+        <li>القائمة يميناً، والأزرار أسفل اليمين، والعودة إلى الأعلى.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ============ decisions ============ -->
+<section class="band wrap" aria-labelledby="dec-h"><div class="in">
+  <h2 class="sh" id="dec-h">ما يُقرَّر قبل البناء</h2>
+  <div class="dec">
+    <article><h3>رواة المقتل</h3><p>يقول المفيد إنّ خبر الخروج والمقتل عنده «ما رواه الكلبيّ والمدائنيّ وغيرهما من أصحاب السيرة» (الإرشاد ٢:٣٢). حذفُ رواية أهل السيرة، كما حُذف خبر الطائف لأنّه عن الزهري، يحذف عاشوراء كلّها تقريباً.</p><p class="rec">أقترح: الإرشاد أصلاً، وعلى شريحته «عن الكلبي والمدائني». ويُقدَّم ما في الكافي وكامل الزيارات والأمالي بسندٍ إمامي حيث وُجد.</p></article>
+    <article><h3>التواريخ</h3><p>المولد: الثالث من شعبان في مسار الشيعة والمصباح، والخامس منه في الإرشاد، وسنة ٣ في الكافي. الشهادة: السبت وله ٥٨ في الإرشاد، والاثنين وله ٥٧ وأشهر في الكافي. سيرة علي تقول الآن «لخمسٍ خلون».</p><p class="rec">أقترح: قول المفيد كما في سيرة النبي ﷺ: ٣ شعبان سنة ٤ (المسار)، والسبت ١٠ المحرّم ٦١ وله ٥٨ (الإرشاد). الباقي في الحاشية، وتُوحَّد سيرة علي عليه.</p></article>
+    <article><h3>المصرع</h3><p>ساعة العصر من يوم العاشر: الضربات، والرأس، والطفل في حِجره، والخيل بعده. كلّها في الإرشاد.</p><p class="rec">أقترح: لا تُرسم. لا ضربة على الشخص المحجّب، ولا رأس ولا دم. ينتهي المشهد عند «وبقي وحده»، ثمّ الخيام بعد العصر، والنصّ وحده يروي الباقي.</p></article>
+    <article><h3>من يُرسم كيف</h3><p>عليّ بن الحسين (ع) إمامٌ وليس من أهل الكساء. وزينب (ع) والعبّاس وعليّ الأكبر حاضرون في أكثر المشاهد.</p><p class="rec">أقترح: السجّاد (ع) بحجابٍ وقرصٍ كالخمسة لأنّه إمام. زينب (ع) ظلٌّ محجّبٌ بلا قرص. العبّاس ظلٌّ يحمل الراية («وأعطى رايته العبّاس أخاه»، ٢:٩٥). والباقون ظلالٌ بلا ملامح.</p></article>
+    <article><h3>المصادر المتأخّرة</h3><p>اللهوف لابن طاووس ومثير الأحزان لابن نما يحفظان خطباً لا يذكرها الإرشاد، منها خطبة زينب (ع) في الكوفة، و«هيهات منّا الذلّة» بلفظها المشهور.</p><p class="rec">أقترح: تُقبل حيث يسكت الأقدم، وعلى الشريحة اسم الكتاب وسنة وفاة صاحبه، ولا تُقدَّم على الإرشاد. البحار دليلٌ فقط.</p></article>
+    <article><h3>اللون</h3><p>الأحمر الداكن وتراب كربلاء على ليلٍ دافئ، كما هنا، أم أسود سيرة علي وذهبها ليبدو الموقعان كتاباً واحداً؟</p><p class="rec">أقترح: الأحمر والتراب. البنية واحدة واللون يفرّق، كما فرّق الأخضر سيرة النبي ﷺ.</p></article>
+  </div>
+</div></section>
+
+<footer class="wrap"><div class="in">مسودة، ٥ تشرين الثاني ٢٠٢٦. لا يُبنى شيءٌ من هذا قبل مطابقة نصوصه.</div></footer>
+</div>
+
+<script src="holy.js"></script>
+<script>
+(() => {
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const DPR = Math.min(2, window.devicePixelRatio || 1);
+  const TAU = Math.PI * 2;
+  const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+  const lerp = (a, b, k) => a + (b - a) * k;
+  const ease = (k) => (k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2);
+  const rng = (seed) => { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); };
+  const holy = (g, o) => (window.Holy ? window.Holy.draw(g, o) : null);
+  const UI = '"IBM Plex Sans Arabic", "Geeza Pro", sans-serif', NASKH = 'Amiri, "Geeza Pro", serif';
+
+  // size a canvas to its box; never paint at 0×0 (thumbnail capture, hidden frames)
+  function fit(cv) {
+    const r = cv.getBoundingClientRect(), w = Math.round(r.width), h = Math.round(r.height);
+    if (w < 2 || h < 2) return null;
+    if (cv.width !== Math.round(w * DPR) || cv.height !== Math.round(h * DPR)) { cv.width = Math.round(w * DPR); cv.height = Math.round(h * DPR); }
+    const g = cv.getContext('2d'); g.setTransform(DPR, 0, 0, DPR, 0, 0); g.clearRect(0, 0, w, h);
+    return { g, w, h };
+  }
+  function progress(sec) { const r = sec.getBoundingClientRect(), span = r.height - innerHeight; return span > 0 ? clamp(-r.top / span) : 1; }
+  function visible(el) { const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight; }
+  function band(g, w, h, yb, amp, f, ph, c0, c1) {
+    g.beginPath(); g.moveTo(0, h);
+    for (let x = 0; x <= w + 8; x += 8) g.lineTo(x, yb - amp * (.6 * Math.sin(x * f + ph) + .4 * Math.sin(x * f * 1.9 + ph * 2.1)));
+    g.lineTo(w, h); g.closePath();
+    const q = g.createLinearGradient(0, yb - amp, 0, h); q.addColorStop(0, c0); q.addColorStop(1, c1); g.fillStyle = q; g.fill();
+  }
+  function glow(g, x, y, r, rgb, a) {
+    const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(${rgb},${a})`); q.addColorStop(1, `rgba(${rgb},0)`);
+    g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2);
+  }
+  // a pitched tent; the doorway can hold lamplight
+  function tent(g, x, y, tw, th, body, lamp) {
+    g.fillStyle = body; g.beginPath(); g.moveTo(x - tw / 2, y); g.lineTo(x - tw * .3, y - th * .72); g.lineTo(x, y - th); g.lineTo(x + tw * .3, y - th * .72); g.lineTo(x + tw / 2, y); g.closePath(); g.fill();
+    g.strokeStyle = 'rgba(0,0,0,.35)'; g.lineWidth = 1; g.beginPath(); g.moveTo(x, y - th); g.lineTo(x, y); g.stroke();
+    if (lamp > 0) {
+      g.fillStyle = `rgba(255,${Math.round(170 + 40 * lamp)},110,${.55 + .35 * lamp})`;
+      g.beginPath(); g.moveTo(x - tw * .1, y); g.lineTo(x, y - th * .5); g.lineTo(x + tw * .1, y); g.closePath(); g.fill();
+    }
+  }
+  // a faceless standing silhouette
+  function person(g, x, y, hh, col, lean = 0) {
+    const r = hh * .07;
+    g.fillStyle = col; g.beginPath(); g.moveTo(x - hh * .16, y);
+    g.quadraticCurveTo(x - hh * .14, y - hh * .55, x - r * 1.7 + lean, y - hh + r * 3.3);
+    g.quadraticCurveTo(x - r * 1.35 + lean, y - hh + r * .1, x + lean, y - hh);
+    g.quadraticCurveTo(x + r * 1.35 + lean, y - hh + r * .1, x + r * 1.7 + lean, y - hh + r * 3.3);
+    g.quadraticCurveTo(x + hh * .14, y - hh * .55, x + hh * .16, y);
+    g.closePath(); g.fill();
+  }
+  // a faceless horseman; dir 1 faces right, -1 left; dip 0..1 lowers the horse's head to drink
+  function horseman(g, x, y, s, col, dir, ph, dip = 0, spear = true) {
+    g.fillStyle = col; g.strokeStyle = col; g.lineCap = 'round'; g.lineJoin = 'round';
+    const X = (dx) => x + dir * dx * s, by = y - s * .6, sw = Math.sin(ph) * s * .045;
+    g.lineWidth = Math.max(1.2, s * .065);
+    [[-.32, sw], [-.22, -sw], [.2, -sw], [.3, sw]].forEach(([dx, o]) => { g.beginPath(); g.moveTo(X(dx), by + s * .06); g.lineTo(X(dx) + o, y - s * .05); g.lineTo(X(dx) + o + dir * s * .02, y); g.stroke(); });
+    g.beginPath(); g.ellipse(x, by, s * .4, s * .165, 0, 0, TAU); g.fill();
+    g.beginPath(); g.ellipse(X(.27), by + s * .01, s * .15, s * .15, 0, 0, TAU); g.fill();
+    g.beginPath(); g.ellipse(X(-.3), by - s * .02, s * .16, s * .16, 0, 0, TAU); g.fill();
+    // neck and head: up and forward, or lowered to the bowl
+    const hb = [X(lerp(.5, .58, dip)), lerp(by - s * .44, y - s * .26, dip)], ang = lerp(.95, 1.45, dip);
+    g.beginPath(); g.moveTo(X(.22), by - s * .1); g.lineTo(X(.38), by + s * .06); g.lineTo(hb[0] + dir * s * .05, hb[1] + s * .07); g.lineTo(hb[0] - dir * s * .05, hb[1] - s * .02); g.closePath(); g.fill();
+    g.save(); g.translate(hb[0], hb[1]); g.rotate(dir * ang); g.beginPath(); g.ellipse(0, s * .09, s * .055, s * .12, 0, 0, TAU); g.fill();
+    g.beginPath(); g.moveTo(-s * .03, -s * .02); g.lineTo(-s * .015, -s * .08); g.lineTo(s * .01, -s * .02); g.fill(); g.restore();
+    g.lineWidth = s * .06; g.beginPath(); g.moveTo(X(-.44), by - s * .06); g.quadraticCurveTo(X(-.58), by + s * .08, X(-.52), by + s * .34); g.stroke();
+    // rider: shoulders, head resting on them, a cloak falling over the horse's side
+    const rx = X(-.02), sy = by - s * .5;
+    g.beginPath(); g.moveTo(X(-.16), by + s * .1); g.lineTo(X(-.13), sy + s * .06); g.quadraticCurveTo(rx, sy - s * .03, X(.11), sy + s * .06); g.lineTo(X(.12), by - s * .05); g.closePath(); g.fill();
+    g.beginPath(); g.arc(rx, sy - s * .06, s * .075, 0, TAU); g.fill();
+    if (spear) {
+      g.lineWidth = Math.max(1, s * .022); g.beginPath(); g.moveTo(X(.14), by + s * .05); g.lineTo(X(.24), by - s * 1.1); g.stroke();
+      g.beginPath(); g.moveTo(X(.24) - s * .018, by - s * 1.06); g.lineTo(X(.245), by - s * 1.2); g.lineTo(X(.24) + s * .018, by - s * 1.06); g.fill();
+    }
+  }
+
+  // ---------- hero: the night of the tenth. The camp's lamps, al-Husayn (ع) seated before his tent,
+  //            the Euphrates on the horizon and the fires of the army all along it ----------
+  const R1 = rng(9);
+  const STARS = Array.from({ length: 240 }, () => ({ x: R1(), y: Math.pow(R1(), 1.5), r: .4 + R1() * 1.2, a: .25 + R1() * .65, sp: .4 + R1() * 1.5, ph: R1() * TAU }));
+  const FIRES = Array.from({ length: 170 }, () => ({ x: R1(), y: R1(), a: .35 + R1() * .6, ph: R1() * TAU, sp: 2 + R1() * 4 }));
+  const PALMS = Array.from({ length: 26 }, () => ({ x: R1(), s: .6 + R1() * .6, l: (R1() - .5) * .5 }));
+  const TENTS = Array.from({ length: 11 }, (_, i) => ({ u: (i / 10) * 2 - 1, s: .7 + R1() * .45, d: R1(), lamp: R1() > .25 ? .6 + R1() * .4 : 0, ph: R1() * TAU }));
+  function palm(g, x, y, s, lean, col) {
+    g.strokeStyle = col; g.fillStyle = col; g.lineWidth = Math.max(1, s * .05); g.lineCap = 'round';
+    const tx = x + lean * s, ty = y - s;
+    g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + lean * s * .3, y - s * .5, tx, ty); g.stroke();
+    for (let i = 0; i < 6; i++) { const a = -Math.PI / 2 + (i - 2.5) * .55; g.beginPath(); g.moveTo(tx, ty); g.quadraticCurveTo(tx + Math.cos(a) * s * .3, ty + Math.sin(a) * s * .3 - s * .05, tx + Math.cos(a) * s * .42, ty + Math.sin(a) * s * .2 + s * .12); g.stroke(); }
+  }
+  function drawHero(g, w, h, t) {
+    const wide = w >= 820, hz = wide ? h * .64 : h * .7;
+    let q = g.createLinearGradient(0, 0, 0, hz);
+    q.addColorStop(0, '#040306'); q.addColorStop(.7, '#0e080b'); q.addColorStop(1, '#25130f');
+    g.fillStyle = q; g.fillRect(0, 0, w, hz + 2);
+    for (const s of STARS) { const a = s.a * (.55 + .45 * Math.sin(t * s.sp + s.ph)); g.fillStyle = `rgba(240,228,210,${a})`; g.beginPath(); g.arc(s.x * w, s.y * hz * .92, s.r, 0, TAU); g.fill(); }
+    // the moon of the ninth night, low and to the side
+    const mx = wide ? w * .08 : w * .14, my = hz * (wide ? .3 : .26), mr = Math.max(9, Math.min(w, h) * .022);
+    glow(g, mx, my, mr * 5, '240,220,190', .08);
+    g.save(); g.beginPath(); g.arc(mx, my, mr, 0, TAU); g.clip();
+    g.fillStyle = '#efe4cf'; g.fillRect(mx - mr, my - mr, mr * 2, mr * 2);
+    g.fillStyle = 'rgba(14,9,11,.94)'; g.beginPath(); g.arc(mx - mr * 1.55, my, mr * 1.2, 0, TAU); g.fill(); g.restore();
+    // plain
+    q = g.createLinearGradient(0, hz, 0, h); q.addColorStop(0, '#1f120d'); q.addColorStop(1, '#090504'); g.fillStyle = q; g.fillRect(0, hz, w, h - hz);
+    // the river: a thin silver line with palms on its far bank
+    for (const p of PALMS) palm(g, p.x * w, hz - 1, h * .028 * p.s, p.l, '#070405');
+    g.fillStyle = 'rgba(156,201,214,.22)'; g.fillRect(0, hz, w, Math.max(2, h * .006));
+    g.fillStyle = 'rgba(200,225,235,.3)'; g.fillRect(0, hz, w, 1);
+    // the army's fires along the bank, across the whole width
+    g.globalCompositeOperation = 'lighter';
+    for (const f of FIRES) {
+      const x = f.x * w, y = hz + 3 + f.y * h * .022, a = f.a * (.6 + .4 * Math.sin(t * f.sp + f.ph));
+      glow(g, x, y, 7, '255,140,60', .35 * a); g.fillStyle = `rgba(255,190,110,${a})`; g.fillRect(x - .8, y - 1.2, 1.6, 2.4);
+    }
+    g.globalCompositeOperation = 'source-over';
+    // the camp
+    const px = wide ? w * .3 : w * .5, cy = wide ? h * .84 : h * .9, bw = wide ? w * .25 : w * .46, fh = Math.max(46, Math.min(h * .16, 150));
+    const sorted = TENTS.slice().sort((a, b) => a.d - b.d);
+    for (const tt of sorted) {
+      const x = px + tt.u * bw, y = cy - (1 - tt.d) * h * .045, s = fh * (.7 + tt.d * .5) * tt.s, lamp = tt.lamp ? tt.lamp * (.8 + .2 * Math.sin(t * 2.3 + tt.ph)) : 0;
+      if (lamp) { g.globalCompositeOperation = 'lighter'; glow(g, x, y - s * .2, s * 1.1, '255,150,80', .14 * lamp); g.globalCompositeOperation = 'source-over'; }
+      tent(g, x, y, s * 1.25, s * .95, `rgb(${Math.round(36 + tt.d * 22)},${Math.round(22 + tt.d * 12)},${Math.round(18 + tt.d * 8)})`, lamp);
+    }
+    // companions at prayer by the tents, faceless
+    [[-.62, .8], [-.4, .62], [.38, .7], [.6, .76]].forEach(([u, k], i) => person(g, px + u * bw, cy + h * .01, fh * .55 * k, 'rgba(8,5,4,.92)', Math.sin(t * .3 + i) * .6));
+    // al-Husayn (ع), seated before the central tent
+    glow(g, px, cy - fh * .3, fh * 1.4, '255,170,90', .12);
+    holy(g, { who: 'husayn', pose: 'sit', x: px, y: cy + h * .02, h: fh * .74, t, amb: .42 });
+  }
+
+  // ---------- scene 1: the road, Medina → Mecca → Karbala, stations as named in al-Irshad ----------
+  // approximate positions (lon, lat); the route is al-Irshad's order, the geography is a sketch
+  const ST = [
+    { n: 'المدينة', lon: 39.61, lat: 24.47, d: 'آخر رجب ٦٠', big: 1, side: 'l' },
+    { n: 'مكّة', lon: 39.83, lat: 21.42, d: '٣ شعبان ← التروية', big: 1, side: 'r' },
+    { n: 'الحاجر', lon: 41.25, lat: 25.15 , side: 'r' },
+    { n: 'زَرود', lon: 42.55, lat: 27.95 , side: 'r' },
+    { n: 'الثعلبية', lon: 42.95, lat: 28.75 , side: 'l' },
+    { n: 'زُبالة', lon: 43.35, lat: 29.35 , side: 'r' },
+    { n: 'بطن العقبة', lon: 43.6, lat: 29.9 , side: 'l' },
+    { n: 'ذو حُسُم', lon: 43.85, lat: 30.55, d: 'لقيه الحرّ' , side: 'r' },
+    { n: 'قصر بني مقاتل', lon: 43.62, lat: 32.15 , side: 'l' },
+    { n: 'نينوى', lon: 43.95, lat: 32.55 , side: 'l' },
+    { n: 'كربلاء', lon: 44.03, lat: 32.62, d: 'الخميس ٢ محرّم ٦١', big: 1 , side: 'r' },
+  ];
+  const KUFA = { lon: 44.4, lat: 32.03 }, ROAD_NOT = [{ lon: 43.85, lat: 30.55 }, { lon: 44.3, lat: 31.45 }, { lon: 44.48, lat: 31.75 }, KUFA];
+  const EUPH = [[42.6, 33.75], [43.5, 33.2], [44.05, 32.75], [44.33, 32.25], [44.5, 31.7], [45.1, 31.25], [45.9, 30.95]];
+  const COAST = [[37.6, 26.6], [38.05, 24.1], [38.6, 23.3], [39.1, 22.3], [39.17, 21.5], [39.6, 20.6], [40.1, 19.9]];
+  const R2 = rng(31), DUNES = Array.from({ length: 140 }, () => ({ x: R2(), y: R2(), l: .02 + R2() * .05, a: .04 + R2() * .07 }));
+  function drawRoad(g, w, h, t, p) {
+    const wide = w >= 820;
+    let q = g.createLinearGradient(0, 0, 0, h); q.addColorStop(0, '#1c120d'); q.addColorStop(1, '#0e0806'); g.fillStyle = q; g.fillRect(0, 0, w, h);
+    g.strokeStyle = 'rgba(201,162,123,1)'; g.lineWidth = 1;
+    for (const d of DUNES) { g.globalAlpha = d.a; const x = d.x * w, y = d.y * h; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo(x + d.l * w * .5, y - 4, x + d.l * w, y + 1); g.stroke(); }
+    g.globalAlpha = 1;
+    // route progress is measured on the map (degrees), so the camera can move without changing it
+    const cosl = Math.cos(27 * Math.PI / 180), G = ST.map((st) => [st.lon * cosl, st.lat]);
+    const L2 = []; let acc = 0; for (let i = 1; i < G.length - 1; i++) { L2.push(acc); acc += Math.hypot(G[i + 1][0] - G[i][0], G[i + 1][1] - G[i][1]); } L2.push(acc);
+    const k1 = ease(clamp((p - .04) / .16)), dwell = clamp((p - .2) / .12), k2 = clamp((p - .32) / .56), drawn = k2 * acc, dh = 7;
+    // camera: the whole road first, then it closes in on Iraq after Dhu Husam
+    const zf = ease(clamp((drawn - L2[dh - 1]) / (acc - L2[dh - 1]))), LON0 = 38.4, LON1 = 45.6, LAT0 = 20.8, LAT1 = 33.8;
+    const mw = wide ? w * .56 : w * .94, mh = wide ? h * .9 : h * .62, s0 = Math.min(mh / (LAT1 - LAT0), mw / ((LON1 - LON0) * cosl));
+    const sc = lerp(s0, s0 * (wide ? 3.3 : 2.6), zf), lonC = lerp((LON0 + LON1) / 2, 43.98, zf), latC = lerp((LAT0 + LAT1) / 2, 31.7, zf);
+    const cx = wide ? w * .3 : w * .5, cyy = wide ? h * .5 : h * .64;
+    const P = (lon, lat) => [cx + (lon - lonC) * cosl * sc, cyy - (lat - latC) * sc];
+    // the sea to the west of the coast
+    g.beginPath(); let v = P(COAST[0][0], COAST[0][1]); g.moveTo(-10, v[1]);
+    COAST.forEach(([lo, la]) => { const u = P(lo, la); g.lineTo(u[0], u[1]); });
+    v = P(COAST[COAST.length - 1][0], COAST[COAST.length - 1][1]); g.lineTo(v[0], h + 10); g.lineTo(-10, h + 10); g.closePath();
+    q = g.createLinearGradient(0, 0, w * .3, 0); q.addColorStop(0, 'rgba(32,52,60,.5)'); q.addColorStop(1, 'rgba(32,52,60,.22)'); g.fillStyle = q; g.fill();
+    g.strokeStyle = 'rgba(156,201,214,.25)'; g.lineWidth = 1; g.stroke();
+    // the Euphrates
+    g.lineJoin = 'round'; g.lineCap = 'round';
+    g.strokeStyle = 'rgba(156,201,214,.18)'; g.lineWidth = 8; g.beginPath(); EUPH.forEach(([lo, la], i) => { const u = P(lo, la); i ? g.lineTo(u[0], u[1]) : g.moveTo(u[0], u[1]); }); g.stroke();
+    g.strokeStyle = 'rgba(156,201,214,.8)'; g.lineWidth = 1.8; g.stroke();
+    const fs = clamp(Math.min(w, h) * .024, 12, 17);
+    g.direction = 'rtl'; g.textBaseline = 'middle';
+    v = P(43.25, 33.3); g.font = `${fs * .85}px ${NASKH}`; g.fillStyle = 'rgba(156,201,214,.8)'; g.textAlign = 'right'; g.fillText('الفرات', v[0] - 10, v[1]);
+    // Kufa: the destination he never reached
+    const kv = P(KUFA.lon, KUFA.lat);
+    g.strokeStyle = 'rgba(239,229,218,.6)'; g.lineWidth = 1.3; g.beginPath(); g.arc(kv[0], kv[1], 4.5, 0, TAU); g.stroke();
+    g.fillStyle = 'rgba(239,229,218,.7)'; g.textAlign = 'left'; g.font = `${fs * .9}px ${NASKH}`; g.fillText('الكوفة', kv[0] + 9, kv[1] + 2);
+    const pts = ST.map((st) => P(st.lon, st.lat)), reachedAt = (i) => (i === 0 ? true : i === 1 ? k1 >= 1 : drawn >= L2[i - 1] - 1e-6);
+    // the road not taken, once he reaches Dhu Husam
+    if (reachedAt(dh)) {
+      const fade = clamp((drawn - L2[dh - 1]) / (acc * .06));
+      g.setLineDash([3, 6]); g.strokeStyle = `rgba(239,229,218,${.4 * fade})`; g.lineWidth = 1.3; g.beginPath();
+      ROAD_NOT.forEach((r, i) => { const u = P(r.lon, r.lat); i ? g.lineTo(u[0], u[1]) : g.moveTo(u[0], u[1]); }); g.stroke(); g.setLineDash([]);
+      const u = P(44.36, 31.5); g.fillStyle = `rgba(239,229,218,${.6 * fade})`; g.font = `${fs * .74}px ${UI}`; g.textAlign = 'left'; g.fillText('طريق العذيب والقادسية', u[0] + 10, u[1]);
+    }
+    // drawn route
+    g.strokeStyle = 'rgba(227,147,127,.95)'; g.lineWidth = 2.6; g.beginPath(); g.moveTo(pts[0][0], pts[0][1]);
+    let head = [lerp(pts[0][0], pts[1][0], k1), lerp(pts[0][1], pts[1][1], k1)]; g.lineTo(head[0], head[1]); g.stroke();
+    if (k2 > 0) {
+      g.beginPath(); g.moveTo(pts[1][0], pts[1][1]);
+      for (let i = 1; i < pts.length - 1; i++) {
+        const l0 = L2[i - 1], l1 = L2[i]; if (drawn <= l0) break;
+        const f = clamp((drawn - l0) / (l1 - l0)); head = [lerp(pts[i][0], pts[i + 1][0], f), lerp(pts[i][1], pts[i + 1][1], f)]; g.lineTo(head[0], head[1]);
+      }
+      g.stroke();
+    }
+    // stations, labelled on the side given in ST
+    ST.forEach((st, i) => {
+      const [x, y] = pts[i], on = reachedAt(i);
+      if (x < -40 || x > w + 40 || y < -40 || y > h + 40) return;
+      g.fillStyle = on ? (st.big ? '#f3d98f' : '#e3937f') : 'rgba(239,229,218,.25)';
+      g.beginPath(); g.arc(x, y, st.big ? 5 : 3.6, 0, TAU); g.fill();
+      if (!on || (!wide && !st.big && !st.d && zf < .5)) return;
+      const right = st.side === 'r', tx = x + (right ? 11 : -11);
+      g.textAlign = right ? 'left' : 'right'; g.font = `${st.big ? 700 : 400} ${st.big ? fs * 1.2 : fs * .95}px ${NASKH}`;
+      g.fillStyle = st.big ? '#f6ecdf' : 'rgba(239,229,218,.88)'; g.fillText(st.n, tx, y);
+      if (st.d) { g.font = `${fs * .72}px ${UI}`; g.fillStyle = '#e3937f'; g.fillText(st.d, tx, y + fs * 1.1); }
+    });
+    // the months in Mecca
+    if (dwell > 0 && dwell < 1 && k2 <= 0) {
+      const [x, y] = pts[1]; g.globalAlpha = Math.sin(dwell * Math.PI);
+      g.font = `${fs * .8}px ${UI}`; g.fillStyle = '#f3d98f'; g.textAlign = 'left';
+      g.fillText('بقيّة شعبان، ورمضان، وشوّال، وذو القعدة،', x + 12, y + fs * 2.4); g.fillText('وثماني ليالٍ من ذي الحجّة', x + 12, y + fs * 3.6);
+      g.globalAlpha = 1;
+    }
+    // the travelling caravan light, and Karbala when he arrives
+    g.globalCompositeOperation = 'lighter'; glow(g, head[0], head[1], 24, '255,214,150', .55);
+    if (k2 >= 1) { const [x, y] = pts[pts.length - 1]; glow(g, x, y, 46 + 6 * Math.sin(t * 1.4), '227,147,127', .4); }
+    g.globalCompositeOperation = 'source-over';
+    g.fillStyle = '#fff1cf'; g.beginPath(); g.arc(head[0], head[1], 2.6, 0, TAU); g.fill();
+    g.font = `${fs * .66}px ${UI}`; g.fillStyle = 'rgba(171,153,139,.7)'; g.textAlign = 'left'; g.fillText('خريطة تقريبية', wide ? w * .03 : w * .04, h - 18);
+  }
+
+  // ---------- scene 2: the water. Noon at Dhu Husam: his young men water al-Hurr's thousand and their horses.
+  //            Then dusk at Karbala: five hundred horsemen on the bank, between him and the river. ----------
+  const R3 = rng(57), HORSES = Array.from({ length: 13 }, (_, i) => ({ u: i / 12, s: .85 + R3() * .3, ph: R3() * TAU })), FAR = Array.from({ length: 70 }, () => ({ u: R3(), s: .7 + R3() * .5, d: R3(), ph: R3() * TAU }));
+  const GUARD = Array.from({ length: 26 }, (_, i) => ({ u: i / 25, s: .85 + R3() * .3, d: R3(), ph: R3() * TAU })), REEDS = Array.from({ length: 90 }, () => ({ u: R3(), h: .5 + R3(), l: (R3() - .5) * .6 }));
+  function drawWater(g, w, h, t, p, stage) {
+    const wide = w >= 820, gy = wide ? h * .82 : h * .86, b = clamp((p - .5) / .14), aN = 1 - b;
+    if (stage) { const dusk = b > .5; stage.classList.toggle('dusk', dusk); stage.classList.toggle('noon', !dusk); }
+    const U = wide ? 1 : .72, hs = h * .13 * U;
+    if (aN > 0) {
+      g.globalAlpha = aN;
+      let q = g.createLinearGradient(0, 0, 0, gy); q.addColorStop(0, '#b99c74'); q.addColorStop(.6, '#e6cfa3'); q.addColorStop(1, '#f2e2bd');
+      g.fillStyle = q; g.fillRect(0, 0, w, gy);
+      glow(g, w * .55, h * .05, Math.max(w, h) * .5, '255,248,225', .5);
+      band(g, w, h, gy - h * .045, h * .012, TAU * 1.2 / w, .9, '#d8b588', '#c49a6a');
+      band(g, w, h, gy, h * .006, TAU * .8 / w, 2.4, '#b48455', '#5e3f26');
+      // heat shimmer
+      g.strokeStyle = 'rgba(255,250,235,.22)'; g.lineWidth = 1;
+      for (let i = 0; i < 7; i++) { const y = gy - h * .05 - i * 5; g.beginPath(); for (let x = 0; x <= w; x += 10) g.lineTo(x, y + Math.sin(x * .03 + t * 3 + i) * 1.4); g.stroke(); }
+      // far mass of the thousand
+      for (const f of FAR) horseman(g, lerp(wide ? w * .46 : w * .38, w * 1.02, f.u), gy - h * .05 + f.d * h * .012, hs * .38 * f.s, `rgba(70,46,30,${.55 + f.d * .25})`, -1, f.ph + t * .5, 0, true);
+      g.font = `${clamp(w * .016, 11, 15)}px ${UI}`; g.fillStyle = 'rgba(60,36,22,.85)'; g.textAlign = 'center'; g.direction = 'rtl';
+      g.fillText('زهاء ألف فارس', wide ? w * .74 : w * .7, gy - hs * 2.2);
+      // his camp, water-skins, and al-Husayn (ع)
+      const camp = wide ? w * .03 : w * .0;
+      [[.04, 1], [.12, .82], [.2, .7]].forEach(([u, k]) => tent(g, camp + u * w, gy - h * .01, hs * 1.5 * k, hs * 1.1 * k, '#6e4a33', 0));
+      for (let i = 0; i < 6; i++) { const x = camp + w * (.235 + i * .013), y = gy - h * .004; g.fillStyle = '#4a2f1f'; g.beginPath(); g.ellipse(x, y - hs * .12, hs * .09, hs * .13, 0, 0, TAU); g.fill(); }
+      holy(g, { who: 'husayn', pose: 'stand', x: wide ? w * .35 : w * .33, y: gy + h * .005, h: hs * 1.75, t, amb: .95, arms: [[.2, -.6]] });
+      // horses being watered in turn
+      const N = HORSES.length, wat = clamp((p - .08) / .34) * N;
+      HORSES.forEach((ho, i) => {
+        const x = lerp(wide ? w * .42 : w * .4, w * .98, ho.u), y = gy + h * .012;
+        const drinking = clamp(wat - i) > 0 && wat - i < 1, done = wat - i >= 1;
+        const dip = drinking ? .9 + .1 * Math.sin(t * 5 + ho.ph) : 0;
+        horseman(g, x, y, hs * ho.s, done ? '#3a2416' : '#2a190f', -1, ho.ph + t * .8, dip, true);
+        if (drinking) {
+          const bx = x - hs * ho.s * .62, by = y - hs * .12;
+          g.fillStyle = '#7a5434'; g.beginPath(); g.ellipse(bx, by + 3, hs * .13, hs * .045, 0, 0, Math.PI); g.fill();
+          g.fillStyle = 'rgba(156,201,214,.9)'; g.fillRect(bx - hs * .1, by + 2, hs * .2, 2);
+          person(g, bx - hs * .2, y, hs * .95, '#24150c', .5);
+        }
+      });
+      g.globalAlpha = 1;
+    }
+    if (b > 0) {
+      g.globalAlpha = b;
+      let q = g.createLinearGradient(0, 0, 0, gy); q.addColorStop(0, '#140b10'); q.addColorStop(.55, '#4a1e1a'); q.addColorStop(1, '#b4553a');
+      g.fillStyle = q; g.fillRect(0, 0, w, gy);
+      const ry = gy - h * .1;
+      // far bank with palms and reeds
+      band(g, w, h, ry - h * .02, h * .006, TAU * 1.4 / w, 1.2, '#1a0e0b', '#120a08');
+      for (let i = 0; i < 18; i++) palm(g, (i / 17) * w * 1.05, ry - h * .02, h * .06 * (.7 + .5 * ((i * 37) % 10) / 10), ((i * 13) % 7 - 3) * .08, '#0c0605');
+      // the river
+      q = g.createLinearGradient(0, ry - h * .015, 0, ry + h * .04); q.addColorStop(0, '#3e6b78'); q.addColorStop(1, '#1d3640');
+      g.fillStyle = q; g.fillRect(0, ry - h * .015, w, h * .055);
+      g.strokeStyle = 'rgba(220,240,245,.35)'; g.lineWidth = 1;
+      for (let i = 0; i < 26; i++) { const x = ((i * 97 + t * 18) % (w + 60)) - 30, y = ry + (i % 5) * h * .008; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 18, y); g.stroke(); }
+      for (const r of REEDS) { const x = r.u * w, y = ry + h * .04; g.strokeStyle = '#140b08'; g.lineWidth = 1.2; g.beginPath(); g.moveTo(x, y); g.lineTo(x + r.l * 6, y - h * .03 * r.h); g.stroke(); }
+      // near ground
+      band(g, w, h, gy - h * .055, h * .004, TAU * .9 / w, 3.1, '#3b2116', '#120906');
+      // the five hundred, on the bank, facing the camp
+      GUARD.forEach((gd) => horseman(g, lerp(wide ? w * .36 : w * .3, w * 1.02, gd.u), gy - h * .03 + gd.d * h * .02, hs * gd.s * .9, '#0d0605', -1, gd.ph + t * .4, 0, true));
+      g.font = `${clamp(w * .016, 11, 15)}px ${UI}`; g.fillStyle = 'rgba(243,217,143,.85)'; g.textAlign = 'center'; g.direction = 'rtl';
+      g.fillText('خمسمائة فارس على الشريعة', wide ? w * .68 : w * .64, gy - hs * 2.05);
+      // the camp, far off, and he stands looking toward the river
+      [[.03, .7], [.09, .6], [.15, .55]].forEach(([u, k]) => tent(g, u * w, gy - h * .05, hs * 1.3 * k, hs * .95 * k, '#24130d', .5 + .3 * Math.sin(t * 2 + u * 9)));
+      holy(g, { who: 'husayn', pose: 'stand', x: wide ? w * .24 : w * .2, y: gy - h * .035, h: hs * 1.25, t, amb: .35 });
+      g.globalAlpha = 1;
+    }
+  }
+
+  // ---------- figure studio: five poses, right to left to match the captions ----------
+  function drawStudio(g, w, h, t) {
+    const poses = ['stand', 'walk', 'sit', 'sujud', 'ride'], col = w / 5, fh = Math.min(h * .66, col * 1.05), y = h * .88;
+    g.strokeStyle = 'rgba(201,165,78,.22)'; g.lineWidth = 1; g.beginPath(); g.moveTo(0, y + .5); g.lineTo(w, y + .5); g.stroke();
+    poses.forEach((pose, i) => {
+      const x = w - (i + .5) * col - (pose === 'sujud' ? fh * .05 : 0);
+      holy(g, { who: 'husayn', pose, x, y, h: pose === 'ride' ? fh * .82 : fh, t, phase: t * .9, amb: .45, flip: pose === 'sujud' || pose === 'ride' });
+    });
+  }
+
+  const water = document.getElementById('maa');
+  const scenes = [
+    { cv: document.getElementById('cv-hero'), draw: drawHero },
+    { cv: document.getElementById('cv-road'), sec: document.getElementById('tariq'), draw: drawRoad },
+    { cv: document.getElementById('cv-water'), sec: water, draw: (g, w, h, t, p) => drawWater(g, w, h, t, p, water.querySelector('.stage')) },
+    { cv: document.getElementById('cv-studio'), draw: drawStudio },
+  ];
+  const t0 = performance.now();
+  function paint(now) {
+    const t = RM ? 0 : (now - t0) / 1000;
+    for (const s of scenes) {
+      if (!visible(s.cv)) continue;
+      const f = fit(s.cv); if (!f) continue;
+      s.draw(f.g, f.w, f.h, t, RM ? 1 : (s.sec ? progress(s.sec) : 0));
+    }
+  }
+  function loop(now) { paint(now); requestAnimationFrame(loop); }
+  const start = () => { if (RM) { paint(0); addEventListener('resize', () => paint(0)); addEventListener('scroll', () => paint(0), { passive: true }); } else requestAnimationFrame(loop); };
+  (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(start, start);
+})();
+</script>
+
+</body></html>

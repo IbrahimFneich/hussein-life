@@ -1,0 +1,31 @@
+/* الحائر: the burial by Banu Asad at dusk, the lone graves through the night, then the shrine and the pilgrims at
+   morning. The scene opens the paper band of #hair, so every colour is set here against .paper. The words keep to a
+   right-hand column; the plain, the graves and the domes take the left and centre. On phones the words sit on top
+   over a scrim and the plain keeps the lower half. */
+.scene.haram .stage { background: #14121c; color: var(--fg); }
+.scene.haram .kick { color: var(--gold-hi); }
+.scene.haram .src { color: var(--gold-hi); border-color: rgba(243, 217, 143, .5); }
+.scene.haram .cap { color: var(--fg); text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 2px 22px rgba(0, 0, 0, .8); }
+.haram .hr-t { top: 8vh; max-width: min(100%, 32rem); }
+.haram .hr-t::before, .haram .hr-end::before {
+  content: ""; position: absolute; z-index: -1; inset: -26vh -6vw -20vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(16, 12, 20, .62), rgba(16, 12, 20, .28) 60%, rgba(16, 12, 20, 0));
+}
+.haram .hr-end { top: 9vh; right: 4vw; max-width: min(46vw, 36rem); }
+.haram .hr-day::before { background: radial-gradient(closest-side, rgba(30, 36, 60, .34), rgba(30, 36, 60, .14) 62%, rgba(30, 36, 60, 0)); }
+.scene.haram .hr-day .cap, .haram .hr-day .salam-big { text-shadow: 0 1px 2px rgba(10, 10, 20, .9), 0 2px 18px rgba(10, 12, 30, .75), 0 0 40px rgba(10, 12, 30, .5); }
+.scene.haram .hr-day .src, .scene.haram .hr-day .kick { text-shadow: 0 1px 3px rgba(0, 0, 0, .9); }
+.scene.haram .hr-day .src { background: rgba(16, 14, 24, .45); }
+.haram .hr-end .cap { max-width: 30ch; }
+.haram .nw { white-space: nowrap; }
+@media (min-width: 641px) {
+  .haram .hr-end .cap { position: relative; max-width: none; }
+  .haram .hr-end .cap::before { content: ""; position: absolute; z-index: -1; inset: -1rem -2.5rem -3.4rem -2.5rem; pointer-events: none; background: radial-gradient(closest-side, rgba(16, 12, 20, .4), rgba(16, 12, 20, .18) 60%, rgba(16, 12, 20, 0)); }
+}
+@media (max-width: 640px) {
+  .haram .hr-t, .haram .hr-end { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .haram .hr-t::before, .haram .hr-end::before { inset: -6vh 0 -9vh; background: linear-gradient(to bottom, rgba(16, 12, 20, .86) 58%, rgba(16, 12, 20, 0)); }
+  .scene.haram .cap { font-size: .98rem; line-height: 1.85; }
+  .haram .salam-big { font-size: 2.3rem; }
+}
+html:not(.fx-on) .haram .hr-t::before, html:not(.fx-on) .haram .hr-end::before, html:not(.fx-on) .haram .hr-end .cap::before { display: none; }
