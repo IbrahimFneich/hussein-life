@@ -1,0 +1,19 @@
+/* توبة الحرّ: a hazy morning. On wide screens the words are dark ink in a right-hand column over the bright eastern sky,
+   on a pale wash; on phones they sit on top over a dark scrim and the field keeps the lower half. Reduced motion stacks
+   them in dark boxes: light ink there. */
+.tawba .stage { background: #d9c9a8; }
+.tawba .tw-t { top: 8vh; max-width: min(100%, 33rem); }
+.tawba .tw-q { max-width: min(100%, 36rem); }
+.tawba .tw-t::before { content: ""; position: absolute; z-index: -1; pointer-events: none; }
+@media (min-width: 641px) {
+  .tawba .tw-t::before { inset: -22vh -6vw -16vh -12vw; background: radial-gradient(closest-side, rgba(246, 238, 222, .7), rgba(246, 238, 222, .34) 60%, rgba(246, 238, 222, 0)); }
+  .fx-on .tawba .cap, .fx-on .tawba .qt { color: #2b190f; text-shadow: 0 1px 12px rgba(255, 244, 224, .9); }
+  .fx-on .tawba .kick { color: #7d2a20; }
+  .fx-on .tawba .src { color: #6b3a1c; border-color: rgba(107, 58, 28, .5); }
+}
+@media (max-width: 640px) {
+  .tawba .tw-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .tawba .tw-t::before { inset: -6vh 0 -9vh; background: linear-gradient(to bottom, rgba(24, 16, 10, .86) 58%, rgba(24, 16, 10, 0)); }
+  .tawba .cap { font-size: .95rem; line-height: 1.8; }
+}
+html:not(.fx-on) .tawba .tw-t::before { display: none; }

@@ -1,0 +1,16 @@
+/* الشريعة: dusk on the Euphrates. The words keep to a right-hand column over the eastern sky; the bank, the river and
+   the camp take the left and centre. On phones the words sit on top over a scrim and the river keeps the lower half. */
+.sharia .stage { background: #2a2a3a; }
+.sharia .sh-t { top: 8vh; max-width: min(100%, 32rem); }
+.sharia .sh-t::before {
+  content: ""; position: absolute; z-index: -1; inset: -26vh -6vw -20vh -12vw; pointer-events: none;
+  background: radial-gradient(closest-side, rgba(14, 12, 22, .58), rgba(14, 12, 22, .26) 60%, rgba(14, 12, 22, 0));
+}
+.sharia .cap { text-shadow: 0 1px 3px rgba(0, 0, 0, .9), 0 2px 22px rgba(0, 0, 0, .8); }
+.sharia .kick { color: var(--gold-hi); }
+@media (max-width: 640px) {
+  .sharia .sh-t { top: 4vh; left: 0; right: 0; max-width: 100%; }
+  .sharia .sh-t::before { inset: -6vh 0 -9vh; background: linear-gradient(to bottom, rgba(14, 12, 22, .84) 58%, rgba(14, 12, 22, 0)); }
+  .sharia .cap { font-size: .98rem; line-height: 1.85; }
+}
+html:not(.fx-on) .sharia .sh-t::before { display: none; }
